@@ -1,0 +1,11 @@
+samples: config/samples.csv      # sample, R1, R2
+outdir: results
+reference: /path/to/genome.fa      # plain or .gz; indexes are built for you
+
+# Optional: VCFs of known variants (dbSNP, Mills indels). When set, base quality recalibration runs.
+# VCF contig names must match the reference, and each needs its .tbi or .idx.
+known_sites: []
+
+# Required: the target BED from your capture kit, same genome build as the reference.
+targets: /path/to/capture_targets.bed
+target_padding: 100              # bases called either side of each target
